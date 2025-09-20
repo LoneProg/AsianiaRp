@@ -1,0 +1,410 @@
+.
+|-- BitcoinPrice.py
+|-- LICENSE
+|-- README.md
+|-- asiania.sql
+|-- filterscripts
+|   |-- fps.amx
+|   `-- fps.pwn
+|-- gamemodes
+|   |-- Axiania.amx
+|   |-- Axiania.pwn
+|   |-- Axiania.xml
+|   |-- modules
+|   |   |-- TBA
+|   |   |   `-- weapon_slots.pwn
+|   |   |-- defines
+|   |   |   |-- colors.pwn
+|   |   |   |-- macros.pwn
+|   |   |   `-- pvars.pwn
+|   |   |-- gameplay
+|   |   |   |-- deathmatch.pwn
+|   |   |   |-- fall.pwn
+|   |   |   |-- pubg.pwn
+|   |   |   `-- tdm.pwn
+|   |   |-- maps
+|   |   |   `-- mapping.pwn
+|   |   |-- player
+|   |   |   |-- clothing.pwn
+|   |   |   |-- player_vehicles.pwn
+|   |   |   `-- walkie.pwn
+|   |   |-- server
+|   |   |   |-- Mysql.ini
+|   |   |   |-- antivpn.pwn
+|   |   |   |-- biz_inventory.pwn
+|   |   |   |-- crates.pwn
+|   |   |   |-- group_inventory.pwn
+|   |   |   |-- house_inventory.pwn
+|   |   |   |-- mysql.pwn
+|   |   |   |-- vehicle_inventory.pwn
+|   |   |   `-- warehouse.pwn
+|   |   |-- textdraws
+|   |   |   |-- achievments.pwn
+|   |   |   |-- notifications.pwn
+|   |   |   `-- speedoMeter.pwn
+|   |   `-- vehicles
+|   |       |-- pickupVehicles.pwn
+|   |       `-- rentVehicles.pwn
+|   |-- server.cfg
+|   `-- server_log.txt
+|-- libmysql.dll
+|-- log-core2.dll
+|-- msvcp100d.dll
+|-- msvcp110.dll
+|-- msvcp120d.dll
+|-- msvcr100.dll
+|-- msvcr100d.dll
+|-- msvcr110.dll
+|-- msvcr120d.dll
+|-- mysql_log.txt
+|-- pawno.zip
+|-- plugins
+|   |-- MapAndreas.dll
+|   |-- MapAndreas.so
+|   |-- SKY.dll
+|   |-- SKY.so
+|   |-- jit.dll
+|   |-- jit.inc
+|   |-- jit.so
+|   |-- mysql.dll
+|   |-- mysql.so
+|   |-- mysql_static.so
+|   |-- pawncmd.dll
+|   |-- pawncmd.so
+|   |-- pawnraknet.cfg
+|   |-- pawnraknet.dll
+|   |-- pawnraknet.so
+|   |-- sscanf.dll
+|   |-- sscanf.so
+|   |-- streamer.dll
+|   `-- streamer.so
+|-- samp-server.exe
+|-- screenshots
+|   |-- sa-mp-080.png
+|   |-- sa-mp-081.png
+|   |-- sa-mp-082.png
+|   |-- sa-mp-083.png
+|   |-- sa-mp-084.png
+|   |-- sa-mp-085.png
+|   |-- sa-mp-086.png
+|   |-- sa-mp-087.png
+|   |-- sa-mp-088.png
+|   |-- sa-mp-089.png
+|   `-- sa-mp-090.png
+|-- scriptfiles
+|   |-- DM
+|   |   |-- Bosque.sfr
+|   |   |-- Burn.sfr
+|   |   |-- Construccion.sfr
+|   |   |-- Estacionamiento.sfr
+|   |   |-- Hooligans.sfr
+|   |   |-- Mina.sfr
+|   |   |-- RcBattle.sfr
+|   |   |-- StripClub.sfr
+|   |   |-- barco1.sfr
+|   |   |-- barco2.sfr
+|   |   |-- bb.sfr
+|   |   |-- beach.sfr
+|   |   |-- camion.sfr
+|   |   |-- cementerio.sfr
+|   |   |-- chemical.sfr
+|   |   |-- dm1.sfr
+|   |   |-- dms.sfr
+|   |   |-- eastern.sfr
+|   |   |-- hilltopnew.sfr
+|   |   |-- hunter.sfr
+|   |   |-- lc.sfr
+|   |   |-- market.sfr
+|   |   |-- muelle.sfr
+|   |   |-- park.sfr
+|   |   |-- sandy.sfr
+|   |   `-- willow.sfr
+|   |-- Event
+|   |   |-- event_001.cfg
+|   |   |-- event_002.cfg
+|   |   |-- event_003.cfg
+|   |   |-- event_004.cfg
+|   |   |-- event_005.cfg
+|   |   |-- event_006.cfg
+|   |   |-- event_007.cfg
+|   |   |-- event_008.cfg
+|   |   |-- event_009.cfg
+|   |   |-- event_010.cfg
+|   |   |-- event_011.cfg
+|   |   |-- event_012.cfg
+|   |   |-- event_013.cfg
+|   |   |-- event_014.cfg
+|   |   |-- event_015.cfg
+|   |   |-- event_016.cfg
+|   |   |-- event_017.cfg
+|   |   |-- event_018.cfg
+|   |   |-- event_019.cfg
+|   |   |-- event_020.cfg
+|   |   |-- event_021.cfg
+|   |   |-- event_022.cfg
+|   |   |-- event_023.cfg
+|   |   |-- event_024.cfg
+|   |   |-- event_025.cfg
+|   |   |-- event_026.cfg
+|   |   |-- event_027.cfg
+|   |   |-- event_028.cfg
+|   |   |-- event_029.cfg
+|   |   |-- event_030.cfg
+|   |   |-- event_031.cfg
+|   |   |-- event_032.cfg
+|   |   |-- event_033.cfg
+|   |   |-- event_034.cfg
+|   |   |-- event_035.cfg
+|   |   |-- event_036.cfg
+|   |   |-- event_037.cfg
+|   |   |-- event_038.cfg
+|   |   `-- event_039.cfg
+|   |-- FALL
+|   |   |-- airport.sfr
+|   |   |-- box.sfr
+|   |   |-- dance.sfr
+|   |   |-- dance2.sfr
+|   |   |-- falls.sfr
+|   |   |-- mechanic.sfr
+|   |   |-- mountain.sfr
+|   |   |-- park.sfr
+|   |   |-- playa.sfr
+|   |   |-- pool.sfr
+|   |   `-- stadium.sfr
+|   |-- Furniture
+|   |   `-- imovina_907.cfg
+|   |-- Kontejneri
+|   |   |-- 1.ini
+|   |   |-- 10.ini
+|   |   |-- 101.ini
+|   |   |-- 102.ini
+|   |   |-- 103.ini
+|   |   |-- 104.ini
+|   |   |-- 105.ini
+|   |   |-- 106.ini
+|   |   |-- 107.ini
+|   |   |-- 108.ini
+|   |   |-- 109.ini
+|   |   |-- 11.ini
+|   |   |-- 110.ini
+|   |   |-- 111.ini
+|   |   |-- 112.ini
+|   |   |-- 113.ini
+|   |   |-- 114.ini
+|   |   |-- 115.ini
+|   |   |-- 116.ini
+|   |   |-- 117.ini
+|   |   |-- 118.ini
+|   |   |-- 119.ini
+|   |   |-- 120.ini
+|   |   |-- 121.ini
+|   |   |-- 122.ini
+|   |   |-- 123.ini
+|   |   |-- 13.ini
+|   |   |-- 14.ini
+|   |   |-- 16.ini
+|   |   |-- 17.ini
+|   |   |-- 18.ini
+|   |   |-- 19.ini
+|   |   |-- 2.ini
+|   |   |-- 20.ini
+|   |   |-- 21.ini
+|   |   |-- 22.ini
+|   |   |-- 23.ini
+|   |   |-- 232.ini
+|   |   |-- 24.ini
+|   |   |-- 25.ini
+|   |   |-- 26.ini
+|   |   |-- 27.ini
+|   |   |-- 28.ini
+|   |   |-- 29.ini
+|   |   |-- 3.ini
+|   |   |-- 30.ini
+|   |   |-- 31.ini
+|   |   |-- 32.ini
+|   |   |-- 33.ini
+|   |   |-- 34.ini
+|   |   |-- 35.ini
+|   |   |-- 36.ini
+|   |   |-- 39.ini
+|   |   |-- 4.ini
+|   |   |-- 40.ini
+|   |   |-- 41.ini
+|   |   |-- 42.ini
+|   |   |-- 43.ini
+|   |   |-- 44.ini
+|   |   |-- 45.ini
+|   |   |-- 47.ini
+|   |   |-- 48.ini
+|   |   |-- 49.ini
+|   |   |-- 5.ini
+|   |   |-- 50.ini
+|   |   |-- 51.ini
+|   |   |-- 52.ini
+|   |   |-- 53.ini
+|   |   |-- 54.ini
+|   |   |-- 55.ini
+|   |   |-- 56.ini
+|   |   |-- 57.ini
+|   |   |-- 58.ini
+|   |   |-- 59.ini
+|   |   |-- 6.ini
+|   |   |-- 60.ini
+|   |   |-- 61.ini
+|   |   |-- 62.ini
+|   |   |-- 63.ini
+|   |   |-- 64.ini
+|   |   |-- 65.ini
+|   |   |-- 66.ini
+|   |   |-- 67.ini
+|   |   |-- 68.ini
+|   |   |-- 69.ini
+|   |   |-- 7.ini
+|   |   |-- 70.ini
+|   |   |-- 71.ini
+|   |   |-- 72.ini
+|   |   |-- 75.ini
+|   |   |-- 76.ini
+|   |   |-- 77.ini
+|   |   |-- 79.ini
+|   |   |-- 80.ini
+|   |   |-- 81.ini
+|   |   |-- 82.ini
+|   |   |-- 83.ini
+|   |   |-- 85.ini
+|   |   |-- 86.ini
+|   |   |-- 87.ini
+|   |   |-- 88.ini
+|   |   |-- 89.ini
+|   |   |-- 90.ini
+|   |   |-- 92.ini
+|   |   |-- 93.ini
+|   |   |-- 94.ini
+|   |   |-- 95.ini
+|   |   |-- 96.ini
+|   |   |-- 97.ini
+|   |   `-- 98.ini
+|   |-- Mysql.ini
+|   |-- Ostalo
+|   |   |-- ActionLogs.log
+|   |   |-- AntiCheat.cfg
+|   |   |-- Ask.log
+|   |   |-- Connect.log
+|   |   |-- DeathLogs.log
+|   |   |-- Disconnect.log
+|   |   |-- HitLogs.log
+|   |   |-- LogBChat.log
+|   |   |-- LogCChat.log
+|   |   |-- LogConnect.log
+|   |   |-- LogEdit.log
+|   |   |-- LogGiveMoneyAdmin.log
+|   |   |-- LogICChat.log
+|   |   |-- LogKomandi.log
+|   |   |-- LogProdajaImovine.log
+|   |   |-- LogProdajaVozila.log
+|   |   |-- LogSChat.log
+|   |   |-- LogTransfer.log
+|   |   |-- LogWT.log
+|   |   |-- Public.log
+|   |   |-- Purchase.log
+|   |   |-- Radio.log
+|   |   |-- ServerStats.cfg
+|   |   |-- StariParovi.cfg
+|   |   |-- StariParovi.ini
+|   |   |-- VehicleLoad.log
+|   |   |-- VehicleStore.log
+|   |   |-- WeaponLogs.log
+|   |   |-- anticheat.ini
+|   |   |-- aport.cfg
+|   |   `-- sport.cfg
+|   |-- RaceCPs
+|   |   `-- race_001.cfg
+|   |-- SAfull.hmap
+|   |-- SAmin.hmap
+|   |-- TDM
+|   |   |-- barcocod.sfr
+|   |   |-- barcosf.sfr
+|   |   |-- base.sfr
+|   |   |-- cantera.sfr
+|   |   |-- country.sfr
+|   |   |-- cs1.sfr
+|   |   |-- lvway.sfr
+|   |   |-- mansion.sfr
+|   |   |-- playa.sfr
+|   |   |-- reina.sfr
+|   |   |-- sfpolice.sfr
+|   |   |-- tdm1.sfr
+|   |   |-- tdms.sfr
+|   |   `-- verdent.sfr
+|   |-- YSI
+|   |   |-- YDBG
+|   |   |   |-- bank.xml
+|   |   |   |-- cars.xml
+|   |   |   |-- moneypoint.xml
+|   |   |   |-- prop.xml
+|   |   |   `-- props.xml
+|   |   |-- _temp_ysi_live_file_.ysi
+|   |   |-- alltests_config.ini
+|   |   |-- core_LANG_DATA.yml
+|   |   |-- test_LANG_DATA.yml
+|   |   |-- test_ini
+|   |   |   |-- test1.ini
+|   |   |   |-- test2.ini
+|   |   |   |-- test3.ini
+|   |   |   |-- test4.ini
+|   |   |   |-- test5.ini
+|   |   |   |-- test6.ini
+|   |   |   |-- test7.ini
+|   |   |   `-- test8.ini
+|   |   |-- test_users
+|   |   |   |-- 00000000.INI
+|   |   |   |-- 00000001.INI
+|   |   |   |-- ind_m.YSI
+|   |   |   |-- ind_t.YSI
+|   |   |   |-- index.YSI
+|   |   |   |-- y_users_v2_1.YSI
+|   |   |   `-- y_users_v2_2.YSI
+|   |   |-- tests
+|   |   |   `-- y_iterate_macro.pwn
+|   |   `-- text
+|   |       |-- core.DE
+|   |       |-- core.DK
+|   |       |-- core.EN
+|   |       |-- core.ES
+|   |       |-- core.FR
+|   |       |-- core.IT
+|   |       |-- core.NL
+|   |       |-- core.PL
+|   |       |-- core.PT
+|   |       |-- core.SE
+|   |       `-- test.EN
+|   |-- YSI.tde
+|   |-- avehitems.txt
+|   |-- barriers.txt
+|   |-- boards.txt
+|   |-- btc.txt
+|   |-- callbackfix.amx
+|   |-- copskins.txt
+|   |-- couches.txt
+|   |-- dodaci.txt
+|   |-- fbiskins.txt
+|   |-- fireBarriers.txt
+|   |-- fireskins.txt
+|   |-- mapedit.db
+|   |-- mapedit_maps.db
+|   |-- maxmind_country.db
+|   |-- medicskins.txt
+|   |-- mehskins.txt
+|   |-- nex-ac_nop_settings.cfg
+|   |-- nex-ac_settings.cfg
+|   |-- server.cfg
+|   |-- server_log.txt
+|   |-- skins.txt
+|   |-- ucskins.txt
+|   `-- vehitems.txt
+|-- server.cfg
+|-- server_log.txt
+|-- tree.txt
+`-- vcruntime140.dll
+
+28 directories, 379 files

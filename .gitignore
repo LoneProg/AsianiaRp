@@ -1,0 +1,22 @@
+pawno
+Mufasa Discord Bot
+gamemodes/Axiania.amx
+gamemodes/server_log.txt
+gamemodes/server.cfg
+plugins/jit.so
+plugins/jit.inc
+plugins/MapAndreas.so
+plugins/mysql_static.so
+plugins/pawncmd.so
+plugins/sscanf.so
+plugins/streamer.so
+plugins/SKY.so
+plugins/pawnraknet.so
+plugins/mysql.so
+screenshots/*
+samp-server.exe
+server_log.txt
+vcruntime140.dll
+msvcp*
+msvcr*
+mysql_log.txt
